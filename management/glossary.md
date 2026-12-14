@@ -16,3 +16,5 @@
 | AGENTS.md | Arquivo de instruções lido por agentes de AI |
 | Skill | Procedimento reutilizável para agentes, num `SKILL.md` |
 | [Claude-only] | Marca de algo que só funciona no Claude Code |
+| Design bible | Curadoria de embasamento (heurísticas, diretrizes, artigos) feita pela dupla para orientar o agente. Proposta na [weekly de 2026-12-14](rituals/2026-12-14-weekly.md); a forma de construí-la está na [OQ-017](open-questions.md) |
+| Builder | Pessoa que constrói produto acumulando papéis (design, gestão, engenharia, dados), por causa do achatamento dos cargos. Possível público ([OQ-018](open-questions.md)) |
