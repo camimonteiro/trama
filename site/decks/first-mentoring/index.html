@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1ª mentoria · Trama</title>
+  <meta name="description" content="Material da 1ª mentoria do Trama com o Danilo Campos: a ideia, como trabalhamos, público, problema, dois conceitos de produto, o mapa da estratégia de cada um, os trade-offs e as decisões que queremos tomar.">
+  <link rel="stylesheet" href="../../assets/tokens.css">
+  <link rel="stylesheet" href="deck.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="topbar">
+    <a class="home" href="../../">← Trama</a>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="themeBtn" aria-label="Alternar tema claro/escuro">◐</button>
+    <button class="iconbtn" id="indexBtn" aria-expanded="false" aria-controls="index">Índice</button>
+  </header>
+
+  <main class="deck" id="deck">
+
+
+    <!-- 01 -->
+    <section class="slide" data-title="Abertura">
+      <div class="inner">
+        <p class="kicker a">1ª mentoria · 15/12/2026</p>
+        <h1>Dois caminhos para o <em>Trama</em>.</h1>
+        <p class="lead a">Onde chegamos, dois conceitos e o que queremos decidir com você.</p>
+        <p class="small a">Camille Monteiro e Lucas Sampaio · mentoria com Danilo Campos</p>
+        <p class="small a">← → ou espaço para navegar · <kbd>I</kbd> abre o índice</p>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="slide" data-title="A ideia">
+      <div class="inner">
+        <p class="kicker a">A ideia</p>
+        <h2>Um <em>copiloto</em> de design que embasa cada decisão de interface.</h2>
+        <div class="cols c3">
+          <div class="box tile a"><span class="glyph" aria-hidden="true">◎</span><h3>Embasa</h3><p>Boas práticas e dados do produto, sempre com a fonte.</p></div>
+          <div class="box tile a"><span class="glyph" aria-hidden="true">⇄</span><h3>Sugere e questiona</h3><p>Protótipos e caminhos alternativos.</p></div>
+          <div class="box tile a"><span class="glyph" aria-hidden="true">?</span><h3>Diz o que falta</h3><p>"Com X, eu conseguiria Y."</p></div>
+        </div>
+        <p class="punch a">A AI sugere. <strong>Quem decide é a pessoa.</strong></p>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="slide" data-title="Como trabalhamos" data-fx="flow">
+      <div class="inner">
+        <p class="kicker a">Metodologia</p>
+        <h2>Cada passo deixa um <em>registro</em>.</h2>
+        <div class="flow a" style="--n:5">
+          <span class="flowline"></span>
+          <div class="step"><strong>Pesquisa</strong><span>sempre com a fonte</span></div>
+          <div class="step"><strong>Suposições</strong><span>risco × evidência</span></div>
+          <div class="step"><strong>Dúvidas</strong><span>questões abertas</span></div>
+          <div class="step"><strong>Decisões</strong><span>contexto e porquê</span></div>
+          <div class="step"><strong>Artefatos</strong><span>no site do projeto</span></div>
+        </div>
+        <div class="cols c4" style="margin-top:var(--space-6)">
+          <div class="box a"><h3>GitHub</h3><p>Fonte da verdade: tudo em texto, público e versionado.</p></div>
+          <div class="box a"><h3>Revisão em dupla</h3><p>Cada mudança passa pela outra pessoa.</p></div>
+          <div class="box a"><h3>AI no time</h3><p>Agentes rascunham e revisam. A dupla decide.</p></div>
+          <div class="box a"><h3>Assíncrono</h3><p>Uma conversa por semana, com ata.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section class="slide" data-title="O que queremos hoje">
+      <div class="inner">
+        <p class="kicker a">Objetivo desta conversa</p>
+        <h2>Sair daqui com uma <em>direção</em>.</h2>
+        <ol class="asks a">
+          <li><div><strong>Qual caminho seguir?</strong><span>Agente conectado às ferramentas do time, ou plataforma de projeto.</span></div></li>
+          <li><div><strong>Quanto de gestão no MVP?</strong><span>Só os artefatos do agente, ou também tarefas e roadmap.</span></div></li>
+          <li><div><strong>Como construir o diferencial?</strong><span>Treinar um modelo, ou dar contexto curado a um modelo de mercado.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section class="slide" data-title="Onde estamos" data-fx="flow">
+      <div class="inner">
+        <p class="kicker a">Cronograma</p>
+        <h2>Fim do discovery, antes da pesquisa de conceito.</h2>
+        <div class="flow a" style="--n:6">
+          <span class="flowline"></span>
+          <div class="step"><strong>Desk research</strong><span>nov · feito</span></div>
+          <div class="step"><strong>Benchmark</strong><span>nov–dez · feito</span></div>
+          <div class="step now"><strong>Conceito + mentoria</strong><span>dez · agora</span></div>
+          <div class="step"><strong>Protótipo e pesquisa</strong><span>jan · entrevistas a partir de 18/01</span></div>
+          <div class="step"><strong>Estratégia e MVP</strong><span>fev–mar</span></div>
+          <div class="step"><strong>Entrega final</strong><span>24/04/2027</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 -->
+    <section class="slide" data-title="O que já sabemos" data-fx="count">
+      <div class="inner">
+        <p class="kicker a">Desk research</p>
+        <h2>O embasamento existe. O tempo e a confiança, não.</h2>
+        <div class="cols c4">
+          <div class="box a"><p class="stat"><span class="count" data-to="63">63</span>%</p><p>citam falta de tempo para pesquisar.</p><span class="src">Maze, 2025</span></div>
+          <div class="box a"><p class="stat"><span class="count" data-to="18">18</span>%</p><p>não sabem se a mudança de design melhorou algo.</p><span class="src">NN/g, 2018</span></div>
+          <div class="box a"><p class="stat"><span class="count" data-to="32">32</span>%</p><p>confiam no resultado da AI.</p><span class="src">Figma, 2025</span></div>
+          <div class="box a"><p class="stat"><span class="count" data-to="20">20</span>–<span class="count" data-to="70">70</span>%</p><p>de acerto da AI ao avaliar interfaces.</p><span class="src">NN/g e Baymard, 2026</span></div>
+        </div>
+        <p class="punch a">No benchmark, cada ferramenta cuida de uma parte. <strong>Nenhuma liga a decisão de design ao embasamento.</strong></p>
+      </div>
+    </section>
+
+    <!-- 07 -->
+    <section class="slide" data-title="Problema">
+      <div class="inner">
+        <p class="kicker a">Problema <span class="tag">hipótese</span></p>
+        <h2>Decide-se interface sem o embasamento que se queria.</h2>
+        <div class="cols c5">
+          <div class="box tile a"><span class="num">01</span><h3>Falta tempo</h3><p>para pesquisar</p></div>
+          <div class="box tile a"><span class="num">02</span><h3>Dados soltos</h3><p>ou nenhum dado</p></div>
+          <div class="box tile a"><span class="num">03</span><h3>Sem medir</h3><p>o que deu certo</p></div>
+          <div class="box tile a"><span class="num">04</span><h3>Saber parado</h3><p>com quem pesquisou</p></div>
+          <div class="box tile a"><span class="num">05</span><h3>AI genérica</h3><p>sem ótica de design</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 -->
+    <section class="slide" data-title="Público">
+      <div class="inner">
+        <p class="kicker a">Público primário <span class="tag">decidido</span></p>
+        <h2><em>Builders</em>: quem constrói e passa pelo design.</h2>
+        <div class="cols c3">
+          <div class="box tile a"><h3>Product designers</h3><p>Decidem e defendem a interface.</p></div>
+          <div class="box tile a"><h3>PMs</h3><p>Ligam dados, problema e projeto.</p></div>
+          <div class="box tile a"><h3>Engenheiros</h3><p>Constroem e precisam de embasamento pronto.</p></div>
+        </div>
+        <p class="punch a">Começar por PMEs e autônomos <span class="tag">hipótese</span></p>
+      </div>
+    </section>
+
+    <!-- 09 -->
+    <section class="slide" data-title="O que não muda">
+      <div class="inner">
+        <p class="kicker a">Comum aos dois caminhos</p>
+        <h2>Um agente que <em>já nasce</em> formado em design.</h2>
+        <div class="cols c2">
+          <div class="box tile a"><span class="glyph" aria-hidden="true">✦</span><h3>A "design bible"</h3><p>Nossa curadoria de heurísticas, diretrizes e pesquisas. Curar dá trabalho, e times enxutos não têm quem faça.</p></div>
+          <div class="box tile a"><span class="glyph" aria-hidden="true">⇢</span><h3>Integrar, não substituir</h3><p>Ninguém troca Jira, GitHub ou Drive. O agente se conecta a eles.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide" data-title="Conceito 1: agente integrado" data-fx="wire">
+      <div class="inner">
+        <p class="kicker a">Conceito 1 <span class="tag">o produto é o agente</span></p>
+        <h2>Mais um designer na sala.</h2>
+        <div class="wire a">
+          <div class="group"><span class="glabel">Ferramentas do time</span><span class="chip">Jira</span><span class="chip">Drive</span><span class="chip">GitHub</span><span class="chip">Analytics</span></div>
+          <span class="pipe" aria-hidden="true"></span>
+          <div class="core"><strong>Agente</strong><span>+ design bible</span></div>
+          <span class="pipe" aria-hidden="true"></span>
+          <div class="group"><span class="glabel">Entrega</span><span class="chip">Insights</span><span class="chip">Análises</span><span class="chip">Protótipos</span></div>
+        </div>
+        <ul class="pc a">
+          <li class="plus">Custo baixo: não guarda dados</li>
+          <li class="plus">Foco no diferencial</li>
+          <li class="minus">Depende de outras ferramentas</li>
+          <li class="minus">Toda ferramenta terá seu agente</li>
+          <li class="money">Assinatura por assento</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide" data-title="Conceito 2: plataforma de projeto" data-fx="space">
+      <div class="inner">
+        <p class="kicker a">Conceito 2 <span class="tag alt">o produto é o espaço de projeto</span></p>
+        <h2>O espaço onde o agente <em>brilha</em>.</h2>
+        <div class="space a">
+          <span class="glabel">Projeto</span>
+          <div class="grid9">
+            <span class="chip">Personas</span><span class="chip">Hipóteses</span><span class="chip">Dados</span>
+            <span class="chip">Pesquisas</span><span class="core"><strong>Agente</strong><span>+ design bible</span></span><span class="chip">Decisões</span>
+            <span class="chip">Tarefas</span><span class="chip">Roadmap</span><span class="chip">Artefatos</span>
+          </div>
+        </div>
+        <ul class="pc a">
+          <li class="plus">A pessoa começa no produto</li>
+          <li class="plus">O conhecimento circula</li>
+          <li class="minus">Custo de nuvem</li>
+          <li class="minus">Concorre com Jira e Asana</li>
+          <li class="minus">Escopo grande</li>
+          <li class="money">Assinatura por espaço + armazenamento</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide" data-title="Caminho intermediário" data-fx="wire">
+      <div class="inner">
+        <p class="kicker a">Entre os dois <span class="tag mid">proposta para o MVP</span></p>
+        <h2>Agente primeiro, projeto aos poucos.</h2>
+        <div class="wire mid a">
+          <div class="group"><span class="glabel">Ferramentas do time</span><span class="chip">Jira</span><span class="chip">Drive</span><span class="chip">GitHub</span><span class="chip">Analytics</span></div>
+          <span class="pipe" aria-hidden="true"></span>
+          <div class="core"><strong>Agente</strong><span>+ design bible</span></div>
+          <span class="pipe" aria-hidden="true"></span>
+          <div class="group"><span class="glabel">Projeto</span><span class="chip">Artefatos com versões</span><span class="chip">Contexto do projeto</span><span class="chip later">Tarefas e roadmap · depois, via Jira</span></div>
+        </div>
+        <ul class="pc a">
+          <li class="plus">Valor desde o 1º uso</li>
+          <li class="plus">O que o agente gera não se perde</li>
+          <li class="minus">Pode ficar no meio</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide" data-title="Estratégia: o framework">
+      <div class="inner">
+        <p class="kicker a">Estratégia inicial <span class="tag">rascunho</span></p>
+        <h2>Um mapa para cada caminho.</h2>
+        <div class="cols c4">
+          <div class="box tile a"><span class="num">01</span><h3>Terreno</h3><p>Onde estamos.</p></div>
+          <div class="box tile a"><span class="num">02</span><h3>Problema</h3><p>O crux numa frase.</p></div>
+          <div class="box tile a"><span class="num">03</span><h3>Vetores</h3><p>Forças a favor (+) e contra (−).</p></div>
+          <div class="box tile a"><span class="num">04</span><h3>Ações</h3><p>Ondas e o que <strong>não</strong> fazer.</p></div>
+        </div>
+        <p class="note a">Mapa da Estratégia, da aula de estratégia do curso. Tudo é hipótese, e campo vazio é alerta. Versão completa no <a href="https://github.com/camimonteiro/trama/blob/main/management/analysis/2026-12-15-initial-strategy-draft.md" target="_blank" rel="noopener">rascunho da estratégia</a>.</p>
+      </div>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide" data-title="Mapa: conceito 1">
+      <div class="inner">
+        <p class="kicker a">Mapa da estratégia <span class="tag">conceito 1 · agente integrado</span></p>
+        <div class="map a">
+          <div class="terrain">
+            <div class="cell"><b class="lbl">01 · Empresa</b>Dupla de designers, sem capital nem engenheiro.</div>
+            <div class="cell"><b class="lbl">Negócio</b>Assinatura por assento; a pessoa adota sozinha.</div>
+            <div class="cell"><b class="lbl">Portfólio</b>Um produto: o agente.</div>
+            <div class="cell"><b class="lbl">Cliente</b>Builders. Tamanho: <em>a definir</em>.</div>
+            <div class="cell"><b class="lbl">Mercado</b>Assistentes genéricos e agentes das ferramentas.</div>
+          </div>
+          <div class="crux"><b class="lbl">02 · Crux</b>Provar que um agente com curadoria de design embasa melhor que um modelo genérico, usando dados de terceiros.</div>
+          <div class="lower">
+            <div class="cell"><b class="lbl">03 · Vetores</b>
+              <ul class="vec">
+                <li class="plus">Conectores (MCP) e modelos melhores</li>
+                <li class="plus">Adoção individual</li>
+                <li class="plus">Custo baixo</li>
+                <li class="minus">Toda ferramenta terá seu agente</li>
+                <li class="minus">Pouca confiança na AI; LGPD</li>
+                <li class="minus">Viés: subestimar as integrações</li>
+              </ul>
+            </div>
+            <div class="cell"><b class="lbl">04 · Ações</b>
+              <ol class="waves">
+                <li><strong>Onda 1</strong> Agente web + design bible + 1 conector</li>
+                <li><strong>Onda 2</strong> Mais conectores e canais</li>
+                <li><strong>Onda 3</strong> Curadoria da própria empresa</li>
+              </ol>
+              <p class="not"><strong>Não:</strong> guardar dados, gerir tarefas, gerar código.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15 -->
+    <section class="slide" data-title="Mapa: conceito 2">
+      <div class="inner">
+        <p class="kicker a">Mapa da estratégia <span class="tag alt">conceito 2 · plataforma de projeto</span></p>
+        <div class="map alt a">
+          <div class="terrain">
+            <div class="cell"><b class="lbl">01 · Empresa</b>Dupla de designers, sem capital nem engenheiro.</div>
+            <div class="cell"><b class="lbl">Negócio</b>Assinatura por espaço; o time adota.</div>
+            <div class="cell"><b class="lbl">Portfólio</b>Espaço de projeto com o agente dentro.</div>
+            <div class="cell"><b class="lbl">Cliente</b>Builders em times pequenos. Tamanho: <em>a definir</em>.</div>
+            <div class="cell"><b class="lbl">Mercado</b>Jira, Linear, Asana, Productboard, Dovetail.</div>
+          </div>
+          <div class="crux"><b class="lbl">02 · Crux</b>Convencer times a adotar mais um espaço de trabalho, oferecendo o que a gestão não faz: ligar dados e decisões ao projeto.</div>
+          <div class="lower">
+            <div class="cell"><b class="lbl">03 · Vetores</b>
+              <ul class="vec">
+                <li class="plus">Conhecimento espalhado</li>
+                <li class="plus">Agente com contexto rende mais</li>
+                <li class="plus">Dados no produto: retenção</li>
+                <li class="minus">Ninguém troca o Jira</li>
+                <li class="minus">Nuvem, LGPD e escopo grande</li>
+                <li class="minus">Viés: supor que nossa dor é de todos</li>
+              </ul>
+            </div>
+            <div class="cell"><b class="lbl">04 · Ações</b>
+              <ol class="waves">
+                <li><strong>Onda 1</strong> Projeto + contexto + agente + artefatos</li>
+                <li><strong>Onda 2</strong> Roadmap, tarefas e importação do Jira</li>
+                <li><strong>Onda 3</strong> Conhecimento da organização</li>
+              </ol>
+              <p class="not"><strong>Não:</strong> competir em tarefas, gerar código, mirar grandes empresas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 16 -->
+    <section class="slide" data-title="Trade-offs" data-fx="spectrum">
+      <div class="inner">
+        <p class="kicker a">Trade-offs</p>
+        <h2>O que cada caminho ganha e o que paga.</h2>
+        <ul class="legend a" aria-label="Legenda">
+          <li><span class="dot c1" aria-hidden="true">1</span>Agente integrado</li>
+          <li><span class="dot c2" aria-hidden="true">2</span>Plataforma de projeto</li>
+          <li><span class="dot mid" aria-hidden="true">1+</span>Intermediário</li>
+        </ul>
+        <div class="spectrum a">
+          <div class="axis">
+            <p class="q">Esforço e custo para lançar</p>
+            <div class="track" role="img" aria-label="Agente integrado: menor. Intermediário: médio. Plataforma de projeto: maior.">
+              <span class="dot c1" style="--x:10%">1</span><span class="dot mid" style="--x:45%">1+</span><span class="dot c2" style="--x:90%">2</span>
+            </div>
+            <p class="poles"><span>menor</span><span>maior</span></p>
+          </div>
+          <div class="axis">
+            <p class="q">Quem precisa dizer sim</p>
+            <div class="track" role="img" aria-label="Agente integrado: uma pessoa. Intermediário: quase sempre uma pessoa. Plataforma de projeto: o time inteiro.">
+              <span class="dot c1" style="--x:10%">1</span><span class="dot mid" style="--x:28%">1+</span><span class="dot c2" style="--x:88%">2</span>
+            </div>
+            <p class="poles"><span>uma pessoa</span><span>o time inteiro</span></p>
+          </div>
+          <div class="axis">
+            <p class="q">Onde o trabalho acontece</p>
+            <div class="track" role="img" aria-label="Agente integrado: nas ferramentas do time. Intermediário: no meio. Plataforma de projeto: dentro do produto.">
+              <span class="dot c1" style="--x:10%">1</span><span class="dot mid" style="--x:50%">1+</span><span class="dot c2" style="--x:90%">2</span>
+            </div>
+            <p class="poles"><span>nas ferramentas do time</span><span>dentro do produto</span></p>
+          </div>
+          <div class="axis">
+            <p class="q">Quando a pessoa vê valor</p>
+            <div class="track" role="img" aria-label="Agente integrado: no primeiro uso. Intermediário: no primeiro uso. Plataforma de projeto: depois de montar o projeto.">
+              <span class="dot c1" style="--x:10%">1</span><span class="dot mid" style="--x:26%">1+</span><span class="dot c2" style="--x:78%">2</span>
+            </div>
+            <p class="poles"><span>no primeiro uso</span><span>depois de montar o projeto</span></p>
+          </div>
+        </div>
+        <div class="cols c3 bets">
+          <div class="box concept a"><h3>Precisa provar</h3><p>Que a curadoria faz diferença.</p><p class="risk">Risco: toda ferramenta ter seu agente.</p></div>
+          <div class="box concept alt a"><h3>Precisa provar</h3><p>Que times aceitam mais uma ferramenta.</p><p class="risk">Risco: virar "mais um Jira".</p></div>
+          <div class="box concept mid a"><h3>Precisa provar</h3><p>Que guardar o que o agente gera tem valor.</p><p class="risk">Risco: ficar no meio.</p></div>
+        </div>
+        <p class="note a hide-sm">Posições relativas, pela nossa leitura. A pesquisa de janeiro vai testar.</p>
+      </div>
+    </section>
+
+    <!-- 17 -->
+    <section class="slide" data-title="Perguntas para você">
+      <div class="inner">
+        <p class="kicker a">Onde queremos sua ajuda</p>
+        <h2>O que queremos decidir com você</h2>
+        <ol class="asks a">
+          <li><div><strong>Qual caminho, e quanto de gestão no MVP?</strong><span>Sem a visão de projeto, o produto "morre na praia"?</span></div></li>
+          <li><div><strong>Os mapas estão certos?</strong><span>Qual risco pesa mais?</span></div></li>
+          <li><div><strong>Design bible: treinar ou dar contexto?</strong><span>E como medir se a curadoria é boa?</span></div></li>
+          <li><div><strong>Primeiro canal</strong><span>Web, plugin do Figma ou IDE?</span></div></li>
+          <li><div><strong>Concorrentes que não vemos</strong><span>Perplexity, Lovable, outros?</span></div></li>
+          <li><div><strong>Builders é amplo demais?</strong><span>Para 6 entrevistas em janeiro.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 18 -->
+    <section class="slide" data-title="Próximos passos" data-fx="flow">
+      <div class="inner">
+        <p class="kicker a">Depois desta mentoria</p>
+        <h2>Fechar a direção antes do recesso.</h2>
+        <div class="flow a" style="--n:3">
+          <span class="flowline"></span>
+          <div class="step"><strong>Refinar o caminho</strong><span>esta semana</span></div>
+          <div class="step"><strong>Protótipo e roteiro</strong><span>04–17/01 · agente simulado</span></div>
+          <div class="step"><strong>Pesquisa de conceito</strong><span>a partir de 18/01</span></div>
+        </div>
+        <p class="big-quote a" style="margin-top:var(--space-8)">Valeu, Danilo!</p>
+        <p class="note a">Tudo no <a href="https://github.com/camimonteiro/trama/tree/main/management" target="_blank" rel="noopener">repositório do projeto</a>.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="navbar" aria-label="Navegação do deck">
+    <span id="counter">01 / 18</span>
+    <span class="hint">← → · espaço · rolagem · I = índice</span>
+    <span class="btns">
+      <button class="iconbtn" id="prevBtn" aria-label="Slide anterior">←</button>
+      <button class="iconbtn" id="nextBtn" aria-label="Próximo slide">→</button>
+    </span>
+  </nav>
+
+  <div class="index" id="index" role="dialog" aria-label="Índice de slides"><ol id="indexList"></ol></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="deck.js"></script>
+</body>
+</html>
