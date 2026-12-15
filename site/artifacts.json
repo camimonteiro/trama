@@ -47,5 +47,12 @@
     "date": "2026-11-24",
     "href": "https://github.com/camimonteiro/trama/blob/main/management/decisions/ADR-0017-revised-project-schedule.md",
     "description": "Discovery, Research, Definition e MVP até a entrega de 24/04/2027, com uma mentoria por bloco. Substitui o ADR-0010."
+  },
+  {
+    "title": "1ª mentoria: dois caminhos para o Trama",
+    "type": "deck",
+    "date": "2026-12-15",
+    "href": "decks/first-mentoring/",
+    "description": "Material da 1ª mentoria com o Danilo: público, problema, dois conceitos de produto, trade-offs e as perguntas que queremos decidir."
   }
 ]

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1ª mentoria · Trama</title>
+  <meta name="description" content="Material da 1ª mentoria do Trama com o Danilo Campos: público, problema, dois conceitos de produto, trade-offs e as decisões que queremos tomar.">
+  <link rel="stylesheet" href="../../assets/tokens.css">
+  <link rel="stylesheet" href="deck.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="topbar">
+    <a class="home" href="../../">← Trama</a>
+    <span class="spacer"></span>
+    <button class="iconbtn" id="themeBtn" aria-label="Alternar tema claro/escuro">◐</button>
+    <button class="iconbtn" id="indexBtn" aria-expanded="false" aria-controls="index">Índice</button>
+  </header>
+
+  <main class="deck" id="deck">
+
+    <!-- 01 -->
+    <section class="slide" data-title="Abertura">
+      <div class="inner">
+        <p class="kicker a">1ª mentoria · 15/12/2026</p>
+        <h1>Dois caminhos para o <em>Trama</em>.</h1>
+        <p class="lead a">Camille Monteiro e Lucas Sampaio, com Danilo Campos. Onde chegamos no discovery, os dois conceitos que estamos considerando e o que precisamos decidir com você.</p>
+        <p class="small a">Use ← → (ou espaço), role a página ou use os botões abaixo. Tecla <kbd>I</kbd> abre o índice.</p>
+      </div>
+    </section>
+
+    <!-- 02 -->
+    <section class="slide" data-title="O que queremos hoje">
+      <div class="inner">
+        <p class="kicker a">Objetivo desta conversa</p>
+        <h2>Sair daqui com uma <em>direção</em>.</h2>
+        <ol class="asks a">
+          <li><div><strong>Qual caminho seguir?</strong><span>Um agente que se conecta ao que o time já usa, ou uma plataforma de projeto com o agente dentro.</span></div></li>
+          <li><div><strong>Quanto de gestão de projetos cabe no MVP?</strong><span>Só os artefatos que o agente gera, ou também tarefas e roadmap.</span></div></li>
+          <li><div><strong>Como construir o diferencial?</strong><span>A curadoria de embasamento ("design bible"): treinar um modelo ou dar contexto a um modelo de mercado.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 03 -->
+    <section class="slide" data-title="O Trama em uma frase">
+      <div class="inner">
+        <p class="kicker a">A ideia</p>
+        <h2>Um <em>copiloto</em> de design que traz embasamento para cada decisão de interface.</h2>
+        <p class="lead a">Ele conecta o craft a dados, métricas e embasamento de UX. A AI embasa, sugere e questiona, e quem decide é a pessoa.</p>
+        <div class="cols c3">
+          <div class="box a"><h3>Embasa</h3><p>Heurísticas, diretrizes, pesquisas e os dados do produto, sempre com a origem.</p></div>
+          <div class="box a"><h3>Sugere e questiona</h3><p>Protótipos e caminhos, separando evidência, interpretação e sugestão.</p></div>
+          <div class="box a"><h3>Diz o que falta</h3><p>Funciona com pouco contexto e explica o que melhoraria a ajuda: "se você tivesse X, eu conseguiria Y".</p></div>
+        </div>
+        <p class="note a">Decisão registrada no DDR-0006. Escopo do MVP: protótipos com histórico de versões, sem código de produção nem handoff (DDR-0005).</p>
+      </div>
+    </section>
+
+    <!-- 04 -->
+    <section class="slide" data-title="Onde estamos" data-fx="flow">
+      <div class="inner">
+        <p class="kicker a">Cronograma</p>
+        <h2>Fim do discovery, antes da pesquisa de conceito.</h2>
+        <div class="flow a" style="--n:6">
+          <span class="flowline"></span>
+          <div class="step"><strong>Desk research</strong><span>nov · feito</span></div>
+          <div class="step"><strong>Contexto e benchmark</strong><span>nov–dez · feito</span></div>
+          <div class="step now"><strong>Conceito + 1ª mentoria</strong><span>dez · agora</span></div>
+          <div class="step"><strong>Protótipo e pesquisa</strong><span>jan · entrevistas a partir de 18/01</span></div>
+          <div class="step"><strong>Estratégia e MVP</strong><span>fev–mar · 2ª e 3ª mentorias</span></div>
+          <div class="step"><strong>Entrega final</strong><span>24/04/2027</span></div>
+        </div>
+        <p class="lead a" style="margin-top:var(--space-6)">Em janeiro, um protótipo navegável, sem identidade e com o agente simulado, vai para uma pesquisa de conceito com pessoas do público.</p>
+      </div>
+    </section>
+
+    <!-- 05 -->
+    <section class="slide" data-title="O que já sabemos">
+      <div class="inner">
+        <p class="kicker a">Desk research e benchmark</p>
+        <h2>O embasamento existe. O tempo e a confiança, não.</h2>
+        <div class="cols c4">
+          <div class="box a"><p class="stat">63%</p><p>citam falta de tempo como o maior desafio para pesquisar.</p><span class="src">Maze, 2025</span></div>
+          <div class="box a"><p class="stat">18%</p><p>não sabem se as mudanças de design foram melhorias.</p><span class="src">NN/g, 2018</span></div>
+          <div class="box a"><p class="stat">32%</p><p>dizem que podem confiar no resultado da AI.</p><span class="src">Figma AI report, 2025</span></div>
+          <div class="box a"><p class="stat">20–70%</p><p>de acerto das ferramentas de AI que avaliam interfaces.</p><span class="src">NN/g e Baymard, 2026</span></div>
+        </div>
+        <p class="lead a" style="margin-top:var(--space-6)">No benchmark (Dovetail, Condens, Amplitude, Productboard, Asana, Jira), cada ferramenta cuida de uma parte: pesquisa, métricas ou trabalho. Nenhuma liga a decisão de design ao embasamento.</p>
+      </div>
+    </section>
+
+    <!-- 06 -->
+    <section class="slide" data-title="Problema">
+      <div class="inner cols c2" style="align-items:center">
+        <div>
+          <p class="kicker a">Problema (hipótese)</p>
+          <h2>Decide-se interface sem o embasamento que se queria ter.</h2>
+        </div>
+        <ul class="clean a">
+          <li><strong>Falta tempo</strong> para pesquisar e para juntar o que já se sabe.</li>
+          <li><strong>Faltam dados ou eles não se conectam.</strong> Muitos projetos não têm dados. Quando têm, eles estão espalhados e desconectados do problema do projeto.</li>
+          <li><strong>Não se sabe o que deu certo</strong> depois do lançamento.</li>
+          <li><strong>O conhecimento não circula.</strong> Fica com quem pesquisou.</li>
+          <li><strong>A AI genérica não basta:</strong> é preciso explicar a ótica de design a cada conversa, e a confiança é baixa.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 07 -->
+    <section class="slide" data-title="Público">
+      <div class="inner">
+        <p class="kicker a">Público primário (DDR-0007)</p>
+        <h2>Builders: quem constrói e passa pelo design.</h2>
+        <div class="cols c3">
+          <div class="box a"><h3>Product designers</h3><p>Decidem a interface e precisam defender essas decisões.</p></div>
+          <div class="box a"><h3>PMs</h3><p>Fazem a ponte entre dados, problema e projeto. Muitas vezes decidem design sem formação na área.</p></div>
+          <div class="box a"><h3>Engenheiros</h3><p>Constroem interfaces e dependem ainda mais de embasamento pronto.</p></div>
+        </div>
+        <p class="lead a" style="margin-top:var(--space-6)">Os cargos estão se achatando, e quem não vem do design é quem mais precisa de embasamento. <strong>Os públicos secundários dependem do caminho escolhido.</strong> Nossa hipótese é começar por pequenas e médias empresas e autônomos: as grandes têm design ops para montar o próprio agente.</p>
+      </div>
+    </section>
+
+    <!-- 08 -->
+    <section class="slide" data-title="O que não muda">
+      <div class="inner">
+        <p class="kicker a">Comum aos dois caminhos</p>
+        <h2>O diferencial é um agente que <em>já nasce</em> formado em design.</h2>
+        <div class="cols c2">
+          <div class="box a"><h3>A "design bible"</h3><p>É uma curadoria nossa de heurísticas, diretrizes, pesquisas e boas práticas. A pessoa não precisa dizer "aja como um designer", e o contexto que ela traz é o do projeto. Qualquer empresa poderia montar um agente, mas curar e manter o embasamento dá trabalho, e times enxutos não têm gente para isso.</p></div>
+          <div class="box a"><h3>Integrar, não substituir</h3><p>Ninguém troca o Jira, o GitHub ou o Drive. Mas um time assinaria um agente que se conecta a eles, via MCP e conectores. O produto tem dois lados: o <strong>motor</strong> (a inteligência curada) e a <strong>interface</strong> (web primeiro).</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 -->
+    <section class="slide" data-title="Conceito 1: agente integrado">
+      <div class="inner cols c2" style="align-items:center">
+        <div>
+          <p class="kicker a">Conceito 1 <span class="tag">visão da Camille</span></p>
+          <h2>Um terceiro designer na sala.</h2>
+          <p class="lead a">O produto é o agente. Ele não guarda os arquivos: lê as fontes do time, cruza tudo e entrega insights, análises, documentos e protótipos.</p>
+        </div>
+        <div class="box concept a">
+          <dl>
+            <dt>Jornada</dt><dd>Conecta repositório, Drive, Jira e analytics → pede uma análise ou um protótipo → recebe a sugestão com a origem e o que falta → decide → exporta (PDF, código, HTML).</dd>
+            <dt>Por que pagariam</dt><dd>Assinatura do agente por assento, com conjuntos de funcionalidades por perfil.</dd>
+            <dt>A favor</dt><dd>Menor custo: não hospeda dados. Foco total no diferencial.</dd>
+            <dt>Contra</dt><dd>O valor sempre depende de outras ferramentas, e a pessoa nunca "começa por nós". Toda ferramenta de dados vai ganhar o próprio agente.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 -->
+    <section class="slide" data-title="Conceito 2: plataforma de projeto">
+      <div class="inner cols c2" style="align-items:center">
+        <div>
+          <p class="kicker a">Conceito 2 <span class="tag alt">visão do Lucas</span></p>
+          <h2>O espaço onde o agente <em>brilha</em>.</h2>
+          <p class="lead a">Como os agentes de código ficam melhores numa interface feita para eles (ex.: Cursor). Cada projeto guarda um contexto leve próprio, e o trabalho fica ligado ao embasamento.</p>
+        </div>
+        <div class="box concept alt a">
+          <dl>
+            <dt>Jornada</dt><dd>Cria o projeto → sobe ou conecta o contexto (personas, hipóteses, dados) → cria tarefas → o agente embasa e gera artefatos ligados a elas → gestores e PMs acompanham no roadmap.</dd>
+            <dt>Por que pagariam</dt><dd>Assinatura por espaço de trabalho ou assento, com limite de armazenamento por projeto.</dd>
+            <dt>A favor</dt><dd>A pessoa começa e trabalha no produto, que funciona sem conectar nada. O conhecimento circula na organização.</dd>
+            <dt>Contra</dt><dd>Custo de nuvem. Concorre com Jira, Asana e Linear: "mais uma ferramenta de gestão". É um escopo grande para dois designers.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 -->
+    <section class="slide" data-title="Caminho intermediário">
+      <div class="inner cols c2" style="align-items:center">
+        <div>
+          <p class="kicker a">Entre os dois <span class="tag mid">proposta para o MVP</span></p>
+          <h2>Agente primeiro, projeto aos poucos.</h2>
+          <p class="lead a">O MVP tem o agente do conceito 1 e uma camada mínima de projeto: o contexto e a <strong>gestão dos artefatos</strong> que ele gera, com versões.</p>
+        </div>
+        <div class="box concept mid a">
+          <dl>
+            <dt>Depois do MVP</dt><dd>Tarefas e roadmap entram como incremento. Em vez de digitar tudo de novo, o agente puxa do Jira, Trello ou Asana via MCP o que o time já mantém lá.</dd>
+            <dt>A favor</dt><dd>Mostra o valor do agente desde o primeiro uso, e o que ele produz não se perde.</dd>
+            <dt>Contra</dt><dd>Pode ficar no meio: pouco para quem quer gestão, e mais do que precisa quem só quer o agente.</dd>
+            <dt>Como decidir</dt><dd>A pesquisa de janeiro pode "prototipar o sonho" completo e mostrar o que gera mais valor para lançar primeiro.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 -->
+    <section class="slide" data-title="Lado a lado">
+      <div class="inner">
+        <p class="kicker a">Trade-offs</p>
+        <h2>A dúvida é a <em>ordem</em> de lançamento.</h2>
+        <table class="compare a">
+          <thead><tr><th></th><th>1 · Agente integrado</th><th>2 · Plataforma de projeto</th><th>Intermediário</th></tr></thead>
+          <tbody>
+            <tr><th>Valor central</th><td>Embasamento sobre os dados que o time já tem</td><td>Contexto, dados e trabalho num lugar só</td><td>O agente + a memória do que ele produz</td></tr>
+            <tr><th>Público secundário</th><td>Quem recebe os artefatos</td><td>Gestores e a organização</td><td>Quem recebe os artefatos, e a organização depois</td></tr>
+            <tr><th>Esforço do MVP</th><td>Menor</td><td>Maior</td><td>Médio</td></tr>
+            <tr><th>Custo de infraestrutura</th><td>Baixo (não hospeda)</td><td>Alto (armazenamento)</td><td>Baixo a médio</td></tr>
+            <tr><th>Maior risco</th><td>Depender de outras ferramentas</td><td>Virar mais um Jira</td><td>Ficar no meio</td></tr>
+            <tr><th>Suposições críticas</th><td>S-12, S-19, S-20</td><td>S-15, S-17, S-21, S-13</td><td>S-19, S-20, S-21</td></tr>
+          </tbody>
+        </table>
+        <p class="note a">S-12: um modelo de mercado com contexto basta · S-13: cabe no prazo · S-15: o conhecimento não circula · S-17: dados desconectados do projeto · S-19: assinariam um agente em vez de trocar de ferramenta · S-20: a curadoria é o diferencial · S-21: projeto e dados são a mesma jornada.</p>
+      </div>
+    </section>
+
+    <!-- 13 -->
+    <section class="slide" data-title="Perguntas para você">
+      <div class="inner">
+        <p class="kicker a">Onde queremos sua ajuda</p>
+        <h2>O que queremos decidir com você</h2>
+        <ol class="asks a">
+          <li><div><strong>Qual caminho, e quanto de gestão no MVP?</strong><span>Sem a visão de projeto o produto "morre na praia"? Ou ela fortalece o agente sem ser o que vende?</span></div></li>
+          <li><div><strong>Design bible: fine-tuning ou contexto/RAG?</strong><span>Hoje supomos um modelo de mercado com contexto curado. Como medir se a curadoria é boa?</span></div></li>
+          <li><div><strong>Primeiro canal</strong><span>Web, plugin do Figma ou IDE? Achamos que web ou plugin dão menos esforço.</span></div></li>
+          <li><div><strong>Concorrentes que não estamos vendo</strong><span>Perplexity e Lovable têm direcionamento de design? Que outras referências olhar (Cursor, AI do Figma)?</span></div></li>
+          <li><div><strong>Builders é amplo demais?</strong><span>Para a pesquisa de janeiro, com 6 pessoas.</span></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 14 -->
+    <section class="slide" data-title="Próximos passos">
+      <div class="inner">
+        <p class="kicker a">Depois desta mentoria</p>
+        <h2>Fechar a direção antes do recesso.</h2>
+        <div class="cols c3">
+          <div class="box a"><span class="num">esta semana</span><h3>Refinar o conceito escolhido</h3><p>Aprofundar a estratégia só do caminho escolhido e registrar as decisões.</p></div>
+          <div class="box a"><span class="num">04–17/01</span><h3>Protótipo e roteiro</h3><p>Protótipo navegável no nosso site, sem identidade e com o agente simulado. Roteiro e recrutamento da pesquisa.</p></div>
+          <div class="box a"><span class="num">a partir de 18/01</span><h3>Pesquisa de conceito</h3><p>Entrevistas com builders para ver o que gera mais valor e o que lançar primeiro.</p></div>
+        </div>
+        <p class="big-quote a" style="margin-top:var(--space-8)">Valeu, Danilo!</p>
+        <p class="note a">Fontes e decisões: <a href="https://github.com/camimonteiro/trama/tree/main/management" target="_blank" rel="noopener">repositório do projeto</a> (brief, mapa de suposições, desk research, benchmark, DDR-0005 a DDR-0007).</p>
+      </div>
+    </section>
+  </main>
+
+  <nav class="navbar" aria-label="Navegação do deck">
+    <span id="counter">01 / 14</span>
+    <span class="hint">← → · espaço · rolagem · I = índice</span>
+    <span class="btns">
+      <button class="iconbtn" id="prevBtn" aria-label="Slide anterior">←</button>
+      <button class="iconbtn" id="nextBtn" aria-label="Próximo slide">→</button>
+    </span>
+  </nav>
+
+  <div class="index" id="index" role="dialog" aria-label="Índice de slides"><ol id="indexList"></ol></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/Observer.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="deck.js"></script>
+</body>
+</html>
