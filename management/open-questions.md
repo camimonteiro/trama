@@ -7,7 +7,7 @@ Status: `open` · `decided` · `dropped`
 | ID | Questão | Contexto | Responsável | Status | Decisão |
 |---|---|---|---|---|---|
 | OQ-001 | Contexto, prazos, marcos e requisitos de entrega do curso Salto | Orientações do curso resumidas em [salto-guidelines](vision/salto-guidelines.md); entrega final em 2027-04-24. O que o PDF não cobre foi para a OQ-011. | Camille | decided | [ADR-0010](decisions/ADR-0010-project-schedule.md) |
-| OQ-002 | Usuário do GitHub do Danilo Campos | Necessário para convidá-lo como colaborador/revisor. O Lucas ficou de pedir ao Danilo ([weekly de 2026-11-03](rituals/2026-11-03-weekly.md)). | Lucas | open | — |
+| OQ-002 | Usuário do GitHub do Danilo Campos | Necessário para convidá-lo como colaborador/revisor. O Lucas ficou de pedir ao Danilo ([weekly de 2026-11-03](rituals/2026-11-03-weekly.md)). Confirmado em 2026-12-15: `danilomcampos` → https://github.com/danilomcampos. Registrado no README e no hub; não pede ADR, por ser um dado e não uma escolha. | Lucas | decided | [README › Time](../README.md#time) |
 | OQ-003 | Nome definitivo do produto | "Trama" é temporário. Verificar marca (INPI), domínio (registro.br) e conflito com ferramentas existentes. Renomear o repo muda a URL do Pages. | Time | open | — |
 | OQ-004 | Licença definitiva do repositório | Hoje sem licença (todos os direitos reservados). | Time | open | — |
 | OQ-005 | Backend/serverless para chamar modelos de AI sem expor chaves | O Pages é estático. Opções a avaliar: Cloudflare Workers, Vercel Functions, Supabase Edge Functions. Definir o backend é próximo passo do time ([weekly de 2026-11-03](rituals/2026-11-03-weekly.md)). | Time + Danilo | open | — |

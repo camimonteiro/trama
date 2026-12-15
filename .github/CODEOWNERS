@@ -1,2 +1,3 @@
-# Each PR requests review from the code owners. Update usernames when OQ-002 / OQ-009 are decided.
+# Each PR requests review from the code owners (the two designers).
+# The mentor (@danilomcampos) is tagged manually on structural decisions, see CONTRIBUTING.md.
 * @camimonteiro @sampaio-lucas
