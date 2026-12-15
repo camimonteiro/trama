@@ -33,3 +33,4 @@ Use o [`_template.md`](_template.md). Toda decisão costuma nascer de uma [quest
 | [DDR-0003](DDR-0003-decks-html-gsap.md) | Decks em HTML + GSAP em `site/decks/<name>/` | aceita |
 | [DDR-0004](DDR-0004-lean-discovery-desk-research-prototyping.md) | Discovery enxuto: desk research e prototipação rápida | aceita |
 | [DDR-0005](DDR-0005-mvp-scope-prototype-copilot.md) | Escopo do MVP: copiloto de design focado em protótipos | aceita |
+| [DDR-0006](DDR-0006-ai-copilot-designer-decides.md) | A AI é copiloto: embasa e questiona, o designer decide | aceita |
