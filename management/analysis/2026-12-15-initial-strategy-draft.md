@@ -2,7 +2,7 @@
 
 - **Card:** [#19](https://github.com/camimonteiro/trama/issues/19) · Concept design
 - **Pessoas:** Camille Monteiro e Lucas Sampaio. Rascunho da Camille, feito com apoio de agente de AI, para a 1ª mentoria (15/12, [#21](https://github.com/camimonteiro/trama/issues/21)).
-- **Status:** **rascunho para a mentoria.** O fechamento da #19 está previsto para 15–26/02 ([ADR-0017](../decisions/ADR-0017-revised-project-schedule.md)). Depois da mentoria, a dupla aprofunda só o caminho escolhido ([#36](https://github.com/camimonteiro/trama/issues/36)).
+- **Status:** **rascunho levado à 1ª mentoria** (15/12). A dupla escolheu o caminho híbrido ([DDR-0008](../decisions/DDR-0008-hybrid-path-project-as-knowledge.md)); o mapa dele ainda precisa ser feito (veja "Depois da mentoria"). O fechamento da #19 está previsto para 15–26/02 ([ADR-0017](../decisions/ADR-0017-revised-project-schedule.md)).
 - **Base:**
   - [conceito inicial](2026-12-15-initial-concept.md) (os dois caminhos);
   - [brief](../vision/brief.md);
@@ -129,7 +129,15 @@ Considerando que o conhecimento de design não circula, que os dados estão desc
 - O conceito 1 encaixa melhor nos recursos da dupla. O conceito 2 encaixa melhor numa dor que a dupla viveu, mas ainda não mediu.
 - Os campos mais fracos dos dois mapas são o tamanho do público ([OQ-019](../open-questions.md)) e o mercado: Perplexity e Lovable ainda não foram estudados.
 
-## Perguntas para a mentoria
+## Depois da mentoria
+Retorno da [1ª mentoria](../rituals/2026-12-15-mentoring.md):
+- **Os mapas e o risco que pesa mais ficaram em aberto** ([OQ-022](../open-questions.md)). A dupla revisa os mapas antes da próxima conversa.
+- **Caminho escolhido:** híbrido ([DDR-0008](../decisions/DDR-0008-hybrid-path-project-as-knowledge.md)). O próximo mapa é dele: a onda 1 do conceito 1 somada ao projeto como conhecimento. Tarefas e roadmap ficam para uma onda futura.
+- **Mercado e atores:** o mentor não citou concorrente direto. O maior risco, para ele, são as **ferramentas internas de empresas grandes**. Isso entra como vetor contra e reforça começar por empresas pequenas e times pequenos ([OQ-021](../open-questions.md)).
+- **Vetor a favor novo (hipótese):** a rastreabilidade de decisões, com quem decidiu e por quê, inclusive via Slack (S-22).
+- **Canal:** app desktop ou web ([OQ-010](../open-questions.md)).
+
+## Perguntas levadas à mentoria
 1. Os cruxes estão bem formulados? O problema central é o mesmo nos dois caminhos?
 2. Qual vetor contra pesa mais: toda ferramenta ter o próprio agente, ou ninguém trocar de ferramenta de gestão?
 3. A ordem das ondas faz sentido? O que o Danilo tiraria da onda 1?

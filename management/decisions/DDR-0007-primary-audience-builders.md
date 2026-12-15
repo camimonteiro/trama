@@ -32,6 +32,7 @@ As suposições novas do Lucas (S-15 a S-18 e S-21) também falam de PMs e pesqu
 - **Fato (acordo da dupla na weekly de 2026-12-14):**
   - o público primário fica em builders;
   - o Lucas concorda e alerta para os públicos secundários, que dependem do conceito.
+- **Fato (1ª mentoria, 15/12):** para o mentor, "builders" não é amplo demais e faz sentido no contexto atual. Ele recomendou começar por empresas pequenas, builders individuais e times pequenos, porque empresas grandes podem fazer ferramentas internas parecidas ([ata](../rituals/2026-12-15-mentoring.md), [OQ-021](../open-questions.md)).
 - **Fonte secundária:** no Brasil, os mais engajados com AI são designers de produto plenos e seniores, em empresas de tecnologia (F11, [desk research](../analysis/2026-11-17-desk-research-data-informed-design.md)). Isso apoia designers como núcleo do público, mas não diz nada sobre PMs e engenheiros.
 - **Hipóteses, não validadas:**
   - S-03 (existe um público definível);

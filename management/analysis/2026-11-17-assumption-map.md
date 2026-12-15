@@ -7,6 +7,7 @@
   - **2026-11-24:** evidência atualizada com o [desk research](2026-11-17-desk-research-data-informed-design.md) (#8). As formas de teste foram ajustadas ao [DDR-0004](../decisions/DDR-0004-lean-discovery-desk-research-prototyping.md), que trocou entrevistas por protótipos e testes de conceito.
   - **2026-12-14:** na [weekly de 07/12](../rituals/2026-12-07-weekly.md), o Lucas revisou o mapa e trouxe quatro suposições novas (S-15 a S-18). Outras duas surgiram na conversa (S-19 e S-20). As notas de S-07, S-12 e S-13 foram atualizadas com o [benchmark](2026-12-14-competitive-benchmark.md) e a discussão. A classificação das novas é proposta, para o Lucas conferir na review.
   - **2026-12-14:** na [weekly de 14/12](../rituals/2026-12-14-weekly.md), o Lucas mostrou as cinco necessidades do PR [#44](https://github.com/camimonteiro/trama/pull/44). Quatro já eram S-15 a S-18, e a quinta entrou como S-21.
+  - **2026-12-15:** na [1ª mentoria](../rituals/2026-12-15-mentoring.md), o Danilo destacou a rastreabilidade de decisões, que entrou como S-22. Ele também considerou que dar contexto ao modelo basta para a design bible ([ADR-0018](../decisions/ADR-0018-design-bible-context-and-skills.md)); isso apoia a S-12 como opinião de especialista, sem mudar a evidência.
   - As classificações continuam sendo proposta. As hipóteses de trabalho estão no [brief](../vision/brief.md).
 
 ## Objetivo
@@ -44,6 +45,7 @@ Deixar explícito o que acreditamos sobre a ideia: quem tem a dor, qual dor, por
 | S-17 | Levantar e organizar dados está desconectado da gestão do projeto: as ferramentas de dados não se conectam ao problema do projeto, e alguém precisa fazer essa ponte. | Lucas, [weekly de 07/12](../rituals/2026-12-07-weekly.md) (FigJam) | médio | **fraca**: o benchmark mostra categorias separadas (analytics, repositório, gestão), mas não mede a dor. Na conversa, a ponte costuma ser papel do PM ou do designer | Teste de conceito (#20), com PMs e "builders" além de designers ([OQ-018](../open-questions.md)) |
 | S-18 | Designers e pesquisadores querem entender, com mais confiança, o que impactou as métricas do produto. O problema é menos a falta de dados e mais a falta de conexão entre eles. | Lucas, [weekly de 07/12](../rituals/2026-12-07-weekly.md) (FigJam) | médio | **fraca**: 18% não sabem se as mudanças de design foram melhorias (F1). Na conversa, pareceu mais relevante para startups, onde uma pessoa acumula funções, do que para empresas grandes | Fase Concept; teste de conceito (#20) |
 | S-21 | A gestão do projeto e a gestão dos dados fazem parte da mesma jornada: ao criar um projeto, a pessoa quer ver de onde vêm os dados e ligar tarefas e artefatos a eles. | Lucas, [weekly de 14/12](../rituals/2026-12-14-weekly.md) (5ª necessidade do PR [#44](https://github.com/camimonteiro/trama/pull/44)) | médio | **fraca**: o benchmark mostra as categorias separadas e sugere o "projeto como unidade de contexto" (implicação 1), mas não mede a dor | Teste de conceito (#20), com PMs e builders ([DDR-0007](../decisions/DDR-0007-primary-audience-builders.md)) |
+| S-22 | Builders querem rastrear de onde veio cada decisão de produto (quem decidiu, por quê e com base em quê), inclusive em conversas fora das ferramentas de design, como no Slack. | Danilo Campos, [1ª mentoria](../rituals/2026-12-15-mentoring.md) | médio | **nenhuma** além da opinião do mentor. Conversa com a "memória das decisões" do [benchmark](2026-12-14-competitive-benchmark.md) (implicação 5) | Pesquisa de conceito de janeiro (#20): perguntar como o time descobre hoje por que uma decisão foi tomada |
 
 ### Desejabilidade: por que AI
 | ID | Suposição | Fonte | Risco | Evidência (24/11) | Como testar |
@@ -73,7 +75,7 @@ Deixar explícito o que acreditamos sobre a ideia: quem tem a dor, qual dor, por
 | | Evidência nenhuma | Evidência fraca | Evidência moderada |
 |---|---|---|---|
 | **Risco alto** | S-02, S-16, S-19, S-20 | S-03, S-05, S-06, S-07, S-11, S-12 | S-01, S-10 |
-| **Risco médio** | S-04, S-08 | S-09, S-13, S-15, S-17, S-18, S-21 | — |
+| **Risco médio** | S-04, S-08, S-22 | S-09, S-13, S-15, S-17, S-18, S-21 | — |
 
 O que mudou em 14/12:
 - **Entraram S-15 a S-21** (a S-21 na weekly de 14/12). Três delas são de risco alto sem evidência: S-16 (projetos sem dados), S-19 (assinar um agente em vez de trocar de ferramenta) e S-20 (curadoria como diferencial).

@@ -5,7 +5,7 @@
 | Marco | O que entrega | Período | Mentoria |
 |---|---|---|---|
 | 0. Fundação | Repo, esteira, hub, deck de onboarding | até 2026-11-06 | — |
-| 1. Descoberta (Discovery) | Contexto (público, necessidades, concorrentes, desk research), concept design (proposta de valor, monetização, jornadas, identidade) e conceito refinado após a mentoria | 2026-11-16 → 2026-12-18 | 1ª (semana de 2026-12-07) |
+| 1. Descoberta (Discovery) | Contexto (público, necessidades, concorrentes, desk research), concept design (proposta de valor, monetização, jornadas, identidade) e conceito refinado após a mentoria | 2026-11-16 → 2026-12-18 | 1ª (15/12/2026, [ata](rituals/2026-12-15-mentoring.md)) |
 | Recesso | — | 2026-12-21 → 2027-01-01 | — |
 | 2. Pesquisa (Research) | Pesquisa conceitual com 6 pessoas usuárias, a partir de um protótipo, e principais insights | 2027-01-04 → 2027-01-29 | — |
 | 3. Definição (Definition) | Conceito revisado; estratégia e MVP (escopo, distribuição, métricas de sucesso, evolução) | 2027-02-01 → 2027-02-26 | 2ª (semana de 2027-02-01) |
@@ -54,8 +54,8 @@ Um marco termina quando todos os critérios dele estão cumpridos. Os mesmos cri
 | 2 | 30/11–04/12 | Concept design: proposta de valor, monetização, jornadas/JTBD, identidade |
 | 3–4 | 07–18/12 | 1ª mentoria e refinamento pós-mentoria |
 | 5–6 | 21/12–01/01/2027 | Recesso |
-| 7 | 04–08/01 | Preparação da pesquisa: metodologia, roteiro, agendas, tags de análise, protótipo |
-| 8–9 | 11–22/01 | Pesquisa conceitual (meta: 6 pessoas) |
+| 7–8 | 04–17/01 | Preparação da pesquisa e protótipo: metodologia, roteiro, recrutamento, agendas, tags de análise ([ADR-0019](decisions/ADR-0019-january-research-schedule.md)) |
+| 9 | 18–22/01 | Pesquisa conceitual (meta: 6 pessoas) |
 | 10 | 25–29/01 | Análise: principais insights |
 | 11–12 | 01–12/02 | 2ª mentoria e revisão conceitual |
 | 13–14 | 15–26/02 | Desenho da estratégia + MVP |
