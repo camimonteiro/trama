@@ -11,7 +11,7 @@ Projeto final do curso **Salto** (Aprender Design). Contexto, prazos e requisito
 |---|---|---|
 | Camille Monteiro | Product designer | [`camimonteiro`](https://github.com/camimonteiro) |
 | Lucas Sampaio | Product designer | [`sampaio-lucas`](https://github.com/sampaio-lucas) |
-| Danilo Campos | Mentor | _pendente_ ([OQ-002](management/open-questions.md)) |
+| Danilo Campos | Mentor | [`danilomcampos`](https://github.com/danilomcampos) |
 
 ## Links
 - **Hub do projeto (GitHub Pages):** `https://camimonteiro.github.io/trama/`
