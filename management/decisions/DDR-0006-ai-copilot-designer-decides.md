@@ -24,7 +24,7 @@ O Trama é um **copiloto**, não um tomador de decisão:
 ## Embasamento
 - **Fato (acordo da dupla na weekly de 2026-12-07):** a ferramenta não substitui o designer e não decide de forma autônoma. Ela dá um direcional e levanta questionamentos. Também ficou combinado o comportamento com pouca ou muita informação.
 - **Fontes secundárias:** F4 (confiança baixa na AI) e F8 (precisão baixa ao julgar qualidade, melhor ao detectar padrões) do [desk research](../analysis/2026-11-17-desk-research-data-informed-design.md). A implicação 4 do [benchmark](../analysis/2026-12-14-competitive-benchmark.md) vai na mesma linha: distinguir evidência, interpretação e sugestão.
-- **Hipótese, não decidido:** a qualidade vem de uma curadoria própria de embasamento (a "design bible"). Como construí-la (fine-tuning ou contexto/RAG) está na [OQ-017](../open-questions.md).
+- **Hipótese, não decidido:** a qualidade vem de uma curadoria própria de embasamento (a "design bible"). Como construí-la (fine-tuning ou contexto/RAG) estava na [OQ-017](../open-questions.md); em 15/12 ficou decidido contexto e skills, sem treinar modelo ([ADR-0018](ADR-0018-design-bible-context-and-skills.md)).
 
 ## Consequências
 - As respostas do agente precisam separar evidência, interpretação e sugestão, e mostrar a origem. Isso conversa com a [H-03](../vision/brief.md).

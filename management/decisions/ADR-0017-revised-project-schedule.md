@@ -5,6 +5,7 @@
 - **Pessoas envolvidas:** Camille Monteiro, Lucas Sampaio (com apoio de agente de AI)
 - **Origem:** [OQ-014](../open-questions.md), [OQ-015](../open-questions.md); [weekly de 2026-11-17](../rituals/2026-11-17-weekly.md) e [weekly de 2026-11-24](../rituals/2026-11-24-weekly.md); issue [#7](https://github.com/camimonteiro/trama/issues/7)
 - **Substitui:** [ADR-0010](ADR-0010-project-schedule.md)
+- **Ajustada por:** [ADR-0019](ADR-0019-january-research-schedule.md) (etapas do Marco 2)
 
 ## Contexto
 O [ADR-0010](ADR-0010-project-schedule.md) dividiu o projeto em Fundação, Descoberta, Conceito, MVP e Entrega final. O board "Design Plan" do Lucas no FigJam propôs outras datas (OQ-014). Na weekly de 24/11, a dupla trocou a pesquisa exploratória com entrevistas por desk research e prototipação rápida ([DDR-0004](DDR-0004-lean-discovery-desk-research-prototyping.md)), limitou o MVP a protótipos ([DDR-0005](DDR-0005-mvp-scope-prototype-copilot.md)) e quis apresentar um modelo inicial ao mentor ainda em dezembro. O Lucas atualizou o board com essas definições.
@@ -17,7 +18,7 @@ O board "Design Plan" (FigJam, lido em 2026-11-24) passa a ser o cronograma do p
 | 0 · Fundação | até 06/11/2026 | Repositório, esteira, hub, deck de onboarding | — |
 | 1 · Descoberta (Discovery) | 16/11 → 18/12/2026 | Contexto (23–27/11); Concept design (30/11–04/12); 1ª mentoria e refinamento pós-mentoria (07–18/12) | 1ª, semana de 07/12 |
 | Recesso | 21/12/2026 → 01/01/2027 | — | — |
-| 2 · Pesquisa (Research) | 04/01 → 29/01/2027 | Preparação da pesquisa (04–08/01); pesquisa conceitual com 6 pessoas (11–22/01); análise (25–29/01) | — |
+| 2 · Pesquisa (Research) | 04/01 → 29/01/2027 | Preparação da pesquisa (04–08/01); pesquisa conceitual com 6 pessoas (11–22/01); análise (25–29/01). Etapas ajustadas pelo [ADR-0019](ADR-0019-january-research-schedule.md): 04–17/01 e 18–22/01 | — |
 | 3 · Definição (Definition) | 01/02 → 26/02/2027 | 2ª mentoria e revisão conceitual (01–12/02); desenho da estratégia + MVP (15–26/02) | 2ª, semana de 01/02 |
 | 4 · MVP | 01/03 → 19/03/2027 | 3ª mentoria e refinamento do MVP | 3ª, semana de 01/03 |
 | 5 · Entrega final | 22/03 → 24/04/2027 | Narrativa e apresentação | — |

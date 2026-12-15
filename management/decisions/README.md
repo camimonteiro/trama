@@ -27,7 +27,9 @@ Use o [`_template.md`](_template.md). Toda decisão costuma nascer de uma [quest
 | [ADR-0014](ADR-0014-pr-review-local-testing.md) | Revisão de PR: teste local quando necessário | aceita |
 | [ADR-0015](ADR-0015-github-desktop-git-client.md) | GitHub Desktop como cliente Git do time | aceita |
 | [ADR-0016](ADR-0016-mandatory-pr-review-trial.md) | Review de PR obrigatória, em caráter de teste | aceita (em teste) |
-| [ADR-0017](ADR-0017-revised-project-schedule.md) | Novo cronograma: Discovery, Research, Definition e MVP | aceita |
+| [ADR-0017](ADR-0017-revised-project-schedule.md) | Novo cronograma: Discovery, Research, Definition e MVP | aceita (Marco 2 ajustado pela ADR-0019) |
+| [ADR-0018](ADR-0018-design-bible-context-and-skills.md) | Design bible por contexto e skills, sem treinar modelo | aceita |
+| [ADR-0019](ADR-0019-january-research-schedule.md) | Cronograma de janeiro: duas semanas de preparação e prototipação | aceita |
 | [DDR-0001](DDR-0001-temporary-name.md) | Nome temporário: Trama | aceita |
 | [DDR-0002](DDR-0002-provisional-visual-identity.md) | Identidade visual provisória (terracota) | aceita |
 | [DDR-0003](DDR-0003-decks-html-gsap.md) | Decks em HTML + GSAP em `site/decks/<name>/` | aceita |
@@ -35,3 +37,4 @@ Use o [`_template.md`](_template.md). Toda decisão costuma nascer de uma [quest
 | [DDR-0005](DDR-0005-mvp-scope-prototype-copilot.md) | Escopo do MVP: copiloto de design focado em protótipos | aceita |
 | [DDR-0006](DDR-0006-ai-copilot-designer-decides.md) | A AI é copiloto: embasa e questiona, o designer decide | aceita |
 | [DDR-0007](DDR-0007-primary-audience-builders.md) | Público primário: builders | aceita |
+| [DDR-0008](DDR-0008-hybrid-path-project-as-knowledge.md) | Caminho híbrido: o agente com o projeto como conhecimento | aceita |

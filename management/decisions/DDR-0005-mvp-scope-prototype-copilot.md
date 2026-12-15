@@ -4,6 +4,7 @@
 - **Data:** 2026-11-24
 - **Pessoas envolvidas:** Camille Monteiro, Lucas Sampaio
 - **Origem:** [weekly de 2026-11-24](../rituals/2026-11-24-weekly.md); relacionada à [OQ-010](../open-questions.md)
+- **Complementada por:** [DDR-0008](DDR-0008-hybrid-path-project-as-knowledge.md) (projeto como conhecimento, avaliação de interfaces e documento de decisões)
 
 ## Contexto
 A ideia do Trama é conectar craft a dados, métricas e embasamento de UX ([brief](../vision/brief.md)). Sem limite de escopo, o MVP poderia crescer para geração de código de produção, handoff para devs e gestão de projetos, o que não cabe no prazo da dupla ([ADR-0010](ADR-0010-project-schedule.md)).
