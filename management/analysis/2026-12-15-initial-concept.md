@@ -70,6 +70,6 @@
 5. O público builders é amplo demais para a pesquisa de janeiro?
 
 ## Próximos passos
-- Estratégia inicial de cada caminho, pelo framework da aula de estratégia: [#19](https://github.com/camimonteiro/trama/issues/19). Rascunho em andamento.
+- Estratégia inicial de cada caminho, pelo Mapa da Estratégia da aula: [#19](https://github.com/camimonteiro/trama/issues/19). Rascunho em [2026-12-15-initial-strategy-draft.md](2026-12-15-initial-strategy-draft.md), com o mapa de cada conceito e o comparativo.
 - Refinar o caminho escolhido depois da mentoria: [#36](https://github.com/camimonteiro/trama/issues/36).
 - Protótipo navegável para a pesquisa de conceito: [#37](https://github.com/camimonteiro/trama/issues/37), em janeiro.
