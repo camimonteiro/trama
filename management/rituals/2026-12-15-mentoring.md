@@ -95,11 +95,11 @@ A dupla vai seguir por um **caminho híbrido**:
 ## Próximos passos
 | O quê | Quem | Quando |
 |---|---|---|
-| Fazer o mapa da estratégia do caminho híbrido e definir qual risco pesa mais ([OQ-022](../open-questions.md)) | Time | a combinar na próxima weekly |
+| Fazer o mapa da estratégia do caminho híbrido e definir qual risco pesa mais ([OQ-022](../open-questions.md), [#50](https://github.com/camimonteiro/trama/issues/50)) | Time | a combinar na próxima weekly |
 | Refinar o conceito no caminho híbrido ([#36](https://github.com/camimonteiro/trama/issues/36)) | Time | até 18/12 ([roadmap](../roadmap.md)) |
-| Definir critérios para medir a qualidade da curadoria ([OQ-020](../open-questions.md)) | Time | a combinar na próxima weekly |
-| Mapear conceitos, tipos de dados e skills do agente ([OQ-020](../open-questions.md)) | Time | a combinar na próxima weekly |
-| Explorar app desktop e web como primeiro canal ([OQ-010](../open-questions.md)) | Time | a combinar na próxima weekly |
-| Discutir o foco em times pequenos dentro de empresas grandes ([OQ-021](../open-questions.md)) | Time | próxima weekly |
-| Pesquisar se Perplexity e Lovable têm direcionamento de design (pendente da [weekly de 14/12](2026-12-14-weekly.md)) | Camille | a combinar na próxima weekly |
+| Definir critérios para medir a qualidade da curadoria ([OQ-020](../open-questions.md), [#51](https://github.com/camimonteiro/trama/issues/51)) | Time | a combinar na próxima weekly |
+| Mapear conceitos, tipos de dados e skills do agente ([OQ-020](../open-questions.md), [#52](https://github.com/camimonteiro/trama/issues/52)) | Time | a combinar na próxima weekly |
+| Explorar app desktop e web como primeiro canal ([OQ-010](../open-questions.md), [#53](https://github.com/camimonteiro/trama/issues/53)) | Time | a combinar na próxima weekly |
+| Discutir o foco em times pequenos dentro de empresas grandes ([OQ-021](../open-questions.md), [#54](https://github.com/camimonteiro/trama/issues/54)) | Time | próxima weekly |
+| Pesquisar se Perplexity e Lovable têm direcionamento de design (pendente da [weekly de 14/12](2026-12-14-weekly.md), [#55](https://github.com/camimonteiro/trama/issues/55)) | Camille | a combinar na próxima weekly |
 | Preparar a pesquisa de conceito ([#11](https://github.com/camimonteiro/trama/issues/11)) e o protótipo ([#37](https://github.com/camimonteiro/trama/issues/37)) no caminho híbrido | Lucas e Camille | 04–17/01/2027 |
