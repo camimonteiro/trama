@@ -30,6 +30,56 @@ const FX = {
     });
     return t;
   },
+  // Numbers count up from zero
+  count(slide) {
+    const t = gsap.timeline();
+    if (RM) return t; // reduced motion: keep the final numbers from the HTML
+    slide.querySelectorAll('.count').forEach((el) => {
+      const o = { v: 0 };
+      const to = +el.dataset.to;
+      el.textContent = '0'; // start at zero before the boxes fade in, so the numbers never jump back
+      t.to(o, { v: to, duration: 1.4, ease: 'power2.out', onUpdate: () => { el.textContent = Math.round(o.v); } }, 0.2);
+    });
+    return t;
+  },
+  // Sources flow into the agent, then out as deliverables
+  wire(slide) {
+    const t = gsap.timeline();
+    const [g1, g2] = slide.querySelectorAll('.wire .group');
+    const pipes = slide.querySelectorAll('.wire .pipe');
+    t.fromTo(g1.querySelectorAll('.chip'), { autoAlpha: 0, x: dist(-16) }, { autoAlpha: 1, x: 0, duration: dur(0.5), stagger: RM ? 0 : 0.08, ease: 'back.out(2)' }, 0.1);
+    t.fromTo(pipes[0], { scaleX: 0 }, { scaleX: 1, duration: dur(0.4), ease: 'none' }, RM ? 0 : 0.5);
+    t.fromTo(slide.querySelector('.wire .core'), { scale: RM ? 1 : 0.6, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: dur(0.6), ease: 'back.out(2.5)' }, RM ? 0 : 0.8);
+    t.fromTo(pipes[1], { scaleX: 0 }, { scaleX: 1, duration: dur(0.4), ease: 'none' }, RM ? 0 : 1.1);
+    t.fromTo(g2.querySelectorAll('.chip'), { autoAlpha: 0, x: dist(16) }, { autoAlpha: 1, x: 0, duration: dur(0.5), stagger: RM ? 0 : 0.08, ease: 'back.out(2)' }, RM ? 0 : 1.4);
+    return t;
+  },
+  // The project assembles around the agent
+  space(slide) {
+    const t = gsap.timeline();
+    t.fromTo(slide.querySelector('.space .core'), { scale: RM ? 1 : 0.5, autoAlpha: 0 }, { scale: 1, autoAlpha: 1, duration: dur(0.6), ease: 'back.out(2.5)' }, 0.1);
+    t.fromTo(slide.querySelectorAll('.grid9 .chip'), { autoAlpha: 0, scale: RM ? 1 : 0.6 }, {
+      autoAlpha: 1, scale: 1, duration: dur(0.5), ease: 'back.out(2)', stagger: RM ? 0 : { each: 0.06, from: 'center' },
+    }, RM ? 0 : 0.5);
+    return t;
+  },
+  // Each option slides from the middle of its axis to its position
+  spectrum(slide) {
+    const t = gsap.timeline();
+    slide.querySelectorAll('.track').forEach((track, i) => {
+      const dots = track.querySelectorAll('.dot');
+      if (RM) {
+        // reduced motion: dots stay at their CSS position and only fade in
+        t.fromTo(dots, { autoAlpha: 0 }, { autoAlpha: 1, duration: dur(0.2) }, 0);
+        return;
+      }
+      t.fromTo(dots, { left: '50%', scale: 0 }, {
+        left: (_, d) => d.style.getPropertyValue('--x'), scale: 1,
+        duration: 0.8, ease: 'expo.out', stagger: 0.06,
+      }, 0.2 + i * 0.12);
+    });
+    return t;
+  },
 };
 
 /* ---------- Fit: scale a slide down when its content is taller than the space ---------- */
