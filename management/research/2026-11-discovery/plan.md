@@ -26,8 +26,8 @@ Resposta deste plano: primeiro desk research e contexto (público, necessidades,
 | 2 | 30/11–04/12 | Discovery | Concept design | Proposta de valor, Monetização, Jornadas, Identidade |
 | 3–4 | 07–18/12 | Discovery | Mentoria + Refinamento pós-mentoria | 1ª mentoria no início da semana de 07/12 |
 | 5–6 | 21/12–01/01/2027 | — | Recesso | — |
-| 7 | 04–08/01 | Research | Preparação da pesquisa | Research assets |
-| 8–9 | 11–22/01 | Research | Pesquisa conceitual | Entrevistas (meta: 6) |
+| 7–8 | 04–17/01 | Research | Preparação da pesquisa e protótipo ([ADR-0019](../../decisions/ADR-0019-january-research-schedule.md)) | Research assets, protótipo |
+| 9 | 18–22/01 | Research | Pesquisa conceitual ([ADR-0019](../../decisions/ADR-0019-january-research-schedule.md)) | Entrevistas (meta: 6) |
 | 10 | 25–29/01 | Research | Análise | Principais insights |
 | 11–12 | 01–12/02 | Definition | Mentoria + Revisão conceitual | 2ª mentoria no início da semana de 01/02 |
 | 13–14 | 15–26/02 | Definition | Desenho da estratégia + MVP | MVP, Distribuição, Métricas de sucesso, Evolução |
@@ -66,7 +66,7 @@ Card: [#16](https://github.com/camimonteiro/trama/issues/16).
 
 ## Research (04/01 → 29/01/2027)
 
-### Preparação da pesquisa (04–08/01)
+### Preparação da pesquisa (04–17/01, [ADR-0019](../../decisions/ADR-0019-january-research-schedule.md))
 **Research assets** (do que precisamos?):
 | Asset | Card |
 |---|---|
@@ -76,7 +76,7 @@ Card: [#16](https://github.com/camimonteiro/trama/issues/16).
 | Tags para análise | [#11](https://github.com/camimonteiro/trama/issues/11) |
 | Protótipo | [#37](https://github.com/camimonteiro/trama/issues/37) |
 
-### Pesquisa conceitual (11–22/01)
+### Pesquisa conceitual (18–22/01, [ADR-0019](../../decisions/ADR-0019-january-research-schedule.md))
 "Usuários — Meta: 6. Quem vamos entrevistar?" O board tem 6 vagas. O perfil das pessoas é [A DEFINIR] e depende do público definido no Contexto. Card: [#20](https://github.com/camimonteiro/trama/issues/20).
 
 ### Análise (25–29/01)

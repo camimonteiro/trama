@@ -2,7 +2,7 @@
 
 - **Card:** [#16](https://github.com/camimonteiro/trama/issues/16) · Discovery, Concept design
 - **Pessoas:** Camille Monteiro e Lucas Sampaio. Consolidação da Camille com apoio de agente de AI, a partir das weeklies de [07/12](../rituals/2026-12-07-weekly.md) e [14/12](../rituals/2026-12-14-weekly.md).
-- **Status:** **para a 1ª mentoria** (15/12, [#21](https://github.com/camimonteiro/trama/issues/21)). Depois dela, o conceito escolhido é refinado na [#36](https://github.com/camimonteiro/trama/issues/36).
+- **Status:** **levado à 1ª mentoria** (15/12, [#21](https://github.com/camimonteiro/trama/issues/21)). **Decisão:** caminho híbrido, com o agente e o projeto como conhecimento, sem tarefas no MVP ([DDR-0008](../decisions/DDR-0008-hybrid-path-project-as-knowledge.md), [ata](../rituals/2026-12-15-mentoring.md)). O refinamento segue na [#36](https://github.com/camimonteiro/trama/issues/36). Este documento fica como registro das opções consideradas.
 - **Base:**
   - [brief](../vision/brief.md);
   - [mapa de suposições](2026-11-17-assumption-map.md);
@@ -21,14 +21,14 @@
 - **O diferencial é o agente especialista em design.**
   - Ele "já nasce formado em design": traz uma curadoria de embasamento (a "design bible", com heurísticas, diretrizes e pesquisas).
   - A pessoa não precisa explicar a ótica de design a cada conversa. O contexto que ela traz é o do projeto.
-  - Como construir essa curadoria está na [OQ-017](../open-questions.md).
+  - Como construir essa curadoria estava na [OQ-017](../open-questions.md), decidida no [ADR-0018](../decisions/ADR-0018-design-bible-context-and-skills.md) (contexto e skills); o que falta está na [OQ-020](../open-questions.md).
 - **Público primário: builders** ([DDR-0007](../decisions/DDR-0007-primary-audience-builders.md)).
 - **MVP de protótipos** ([DDR-0005](../decisions/DDR-0005-mvp-scope-prototype-copilot.md)):
   - protótipos com histórico de versões, sem código de produção nem handoff;
   - o produto tem dois lados: o **motor** (a inteligência curada) e a **interface**. O primeiro canal (web, plugin ou IDE) segue em aberto na [OQ-010](../open-questions.md), com a web como hipótese.
 - **Integrar antes de substituir:** Jira, GitHub, Drive e analytics continuam onde estão (implicação 7 do benchmark).
 
-**O ponto em aberto:** quanto de contexto e de gestão de projeto o produto guarda e oferece no MVP ([OQ-016](../open-questions.md)).
+**O ponto que estava em aberto:** quanto de contexto e de gestão de projeto o produto guarda e oferece no MVP ([OQ-016](../open-questions.md)). Decidido na mentoria: caminho híbrido, com o projeto como conhecimento e sem tarefas ([DDR-0008](../decisions/DDR-0008-hybrid-path-project-as-knowledge.md)).
 
 ## Os caminhos
 
@@ -62,7 +62,9 @@
 - **Protótipo da pesquisa de janeiro:** **sem identidade** e sem design system próprio, com agente simulado (weekly de 14/12).
 - **Identidade definitiva:** fica para depois da pesquisa ([OQ-008](../open-questions.md)).
 
-## Perguntas para a 1ª mentoria
+## Perguntas levadas à 1ª mentoria
+As respostas estão na [ata](../rituals/2026-12-15-mentoring.md).
+
 1. Qual caminho seguir, e quanto de gestão de projetos cabe no MVP ([OQ-016](../open-questions.md))?
 2. A "design bible": fine-tuning ou contexto e RAG sobre um modelo de mercado? Como medir se ela é boa ([OQ-017](../open-questions.md))?
 3. Primeiro canal: web, plugin do Figma ou IDE ([OQ-010](../open-questions.md))?

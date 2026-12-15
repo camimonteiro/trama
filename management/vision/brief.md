@@ -16,8 +16,8 @@ Sem embasamento, a decisão fica mais difícil de tomar e de defender (S-01, S-0
 
 ## Público
 **Builders** ([DDR-0007](../decisions/DDR-0007-primary-audience-builders.md)): product designers, PMs e engenheiros que constroem produto digital e passam pelo design em algum momento.
-- **Públicos secundários:** dependem do conceito escolhido na 1ª mentoria ([conceitos](../analysis/2026-12-15-initial-concept.md)).
-- **Porte da empresa:** pequenas e médias empresas e autônomos primeiro, como hipótese (H-05).
+- **Públicos secundários:** dependem do conceito. Na 1ª mentoria, a dupla escolheu o caminho híbrido ([DDR-0008](../decisions/DDR-0008-hybrid-path-project-as-knowledge.md)). Com o documento compartilhável de decisões, os stakeholders que leem esses documentos viram candidatos a público secundário; isso ainda é hipótese e será refinado na [#36](https://github.com/camimonteiro/trama/issues/36).
+- **Porte da empresa:** pequenas e médias empresas e autônomos primeiro, como hipótese (H-05). Na [1ª mentoria](../rituals/2026-12-15-mentoring.md), o Danilo reforçou começar por empresas pequenas, builders individuais e times pequenos. Times pequenos dentro de empresas grandes estão em discussão ([OQ-021](../open-questions.md)).
 
 ## Hipóteses
 > **Proposta de 2026-11-24**, consolidada a partir do [mapa de suposições](../analysis/2026-11-17-assumption-map.md) (S-xx) e do [desk research](../analysis/2026-11-17-desk-research-data-informed-design.md) (F1–F11). O Lucas revisa e complementa no PR [#32](https://github.com/camimonteiro/trama/pull/32) ([ADR-0016](../decisions/ADR-0016-mandatory-pr-review-trial.md)). Pelo [DDR-0004](../decisions/DDR-0004-lean-discovery-desk-research-prototyping.md), a validação acontece com protótipos e testes de conceito ([#20](https://github.com/camimonteiro/trama/issues/20)). Os limiares de sucesso estão `[A DEFINIR]` pela dupla.
